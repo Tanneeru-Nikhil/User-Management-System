@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit User</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="editUser-page">
+    <div class="centered-container"> 
+        <h1> Edit page </h1>
+        <form method="post" action="/user/<%=user.id%>?_method=PATCH">
+            <p><strong>Email:</strong> <%=user.email%></p>
+            
+            <label for="username">Username</label>
+            <textarea name ="username" id="username"><%=user.username%></textarea>
+            
+            <label for="password">New Password (optional)</label>
+            <input 
+                type="password" 
+                name="password" 
+                id="password" 
+                placeholder="Enter new password to change (optional)" 
+            />
+            
+            <button>Edit</button>
+        </form>
+    </div>
+</body>
+</html>

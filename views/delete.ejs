@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete user</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="centered-container"> <h1>Deleting this user</h1>
+        <h3>Are you sure you want to delete this user?</h3>
+        
+        <p><strong>User ID:</strong> <%=user.id%></p> <p><strong>User Email:</strong> <%=user.email%></p>
+        <p><strong>Username:</strong> <%=user.username%></p>
+
+        <form method="get" action="/user/<%=user.id%>/delete"> 
+            <label for="password">Enter password to confirm delete</label>
+            <input type="password" name="password" placeholder="Enter password" required/>
+            <button style="background-color: #dc3545;">Yes, Delete</button> </form>
+    </div>
+</body>
+</html>
